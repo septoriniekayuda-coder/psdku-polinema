@@ -1,0 +1,49 @@
+:host ::ng-deep .berita-content p {
+  color: #334155;
+  line-height: 1.85;
+  margin-bottom: 1.25rem;
+}
+
+:host ::ng-deep .berita-content h2,
+:host ::ng-deep .berita-content h3 {
+  color: #0f1e4a;
+  font-weight: 700;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+:host ::ng-deep .berita-content h2 {
+  font-size: 1.35rem;
+}
+
+:host ::ng-deep .berita-content h3 {
+  font-size: 1.15rem;
+}
+
+:host ::ng-deep .berita-content ul,
+:host ::ng-deep .berita-content ol {
+  margin: 0.75rem 0 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+:host ::ng-deep .berita-content ul {
+  list-style-type: disc;
+}
+
+:host ::ng-deep .berita-content ol {
+  list-style-type: decimal;
+}
+
+:host ::ng-deep .berita-content a {
+  color: #ea7a0c;
+  text-decoration: underline;
+}
+
+:host ::ng-deep .berita-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.25rem 0;
+}

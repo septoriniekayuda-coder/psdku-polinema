@@ -1,0 +1,3 @@
+Proyek: backend Spring Boot (Maven, Java 21, PostgreSQL, JPA) untuk fitur Organisasi Mahasiswa Polinema PSDKU Lumajang. Frontend dari dosen ada di folder frontend/. Jangan ubah desain yang sudah ada, hanya sambungkan ke API dan lengkapi halaman yang belum ada.
+ATURAN HEMAT REQUEST: jangan bertanya konfirmasi, ambil keputusan sendiri dan catat asumsi di akhir. Tulis banyak file dalam satu langkah. Jangan membaca ulang file yang sudah dibaca. Jalankan build/compile maksimal satu kali per tugas. Laporan akhir maksimal 10 baris. Bahasa Indonesia.
+Paket: controller, service, repository, entity, dto.

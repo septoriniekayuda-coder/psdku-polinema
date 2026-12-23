@@ -1,0 +1,12 @@
+# Angular / Frontend
+**/dist/
+**/node_modules/
+**/.angular/
+
+# Spring Boot / Maven
+**/target/
+
+# Lainnya
+*.log
+.DS_Store
+Thumbs.db
